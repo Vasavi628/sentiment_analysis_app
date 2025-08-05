@@ -19,7 +19,7 @@ This is a simple web application built using Streamlit and TextBlob that analyze
 
 ```bash
 python -m venv venv
-source venv/bin/activate  # On Windows use `venv\Scripts\activate`
+source venv/bin/activate  # On Windows use 
 ```
 
 4. **Install dependencies**:
